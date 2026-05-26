@@ -1,0 +1,18 @@
+.addTodoForm{
+  display: flex;
+  flex:1;
+  margin-top: 24px!important;
+
+  
+}
+
+.btn{
+  margin-left: 13px;
+}
+
+input::placeholder {
+  font-style: italic;
+  color:grey;
+  opacity: 0.1;
+}
+
